@@ -1,0 +1,15 @@
+{
+    "name": "client-projet",
+    "version": "1.0.0",
+    "description": "Projet de test utilisant le package local mon-package",
+    "main": "test.js",
+    "scripts": {
+      "start": "node test.js"
+    },
+    "author": "Achref",
+    "license": "MIT",
+    "dependencies": {
+      "mon-package": "file:../mon-package"
+    }
+  }
+  

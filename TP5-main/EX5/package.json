@@ -1,0 +1,9 @@
+{
+    "name": "tp-node",
+    "version": "1.0.0",
+    "scripts": {
+      "start": "node serveur.js",
+      "dev": "nodemon serveur.js"
+    }
+  }
+  
